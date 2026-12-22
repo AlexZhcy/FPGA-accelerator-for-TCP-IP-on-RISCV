@@ -7,7 +7,7 @@ This file is the concise command sheet for programming and testing the v40 hand-
 Run PowerShell and enter:
 
 ```powershell
-$r = 'E:\RISC-V\RISC-V_version40_handin'
+$r = 'E:\FPGA-accelerator-for-TCP-IP-on-RISCV-main\FPGA-accelerator-for-TCP-IP-on-RISCV-main'
 Set-Location $r
 ```
 
@@ -26,7 +26,7 @@ TCP port    5001
 Use Quartus Programmer to load:
 
 ```text
-E:\RISC-V\RISC-V_version40_handin\board\output_files\de2_115_v40_25mhz_tcp_zero_copy_time_limited.sof
+E:\FPGA-accelerator-for-TCP-IP-on-RISCV-main\FPGA-accelerator-for-TCP-IP-on-RISCV-main\board\output_files\de2_115_v40_25mhz_tcp_zero_copy_time_limited.sof
 ```
 
 Common reset-latched switch settings for SGDMA tests:
@@ -212,7 +212,7 @@ The acceptance script pauses when the reset-latched switch configuration must be
 Board-test CSV, JSON, and TXT files are saved under:
 
 ```text
-E:\RISC-V\RISC-V_version40_handin\logs\physical_board
+E:\FPGA-accelerator-for-TCP-IP-on-RISCV-main\FPGA-accelerator-for-TCP-IP-on-RISCV-main\logs\physical_board
 ```
 
 For each formal result, retain the PC-side result files and the matching UART baseline/final snapshot.
